@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="OOQONQ Store — contemporary women's fashion with timeless style.">
+<title>OOQONQ Store | Women's Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.site-header nav').classList.toggle('active')">☰</button>
+  <a class="logo" href="index.html">OOQONQ Store</a>
+  <nav>
+    <a href="#product">Product</a>
+    <a href="#reviews">Reviews</a><a href="#suggested">You May Also Like</a>
+    <a href="#footer">Information</a>
+  </nav>
+</header>
+
+<main>
+<section class="product-section" id="product">
+  <div class="product-gallery">
+    <div class="product-image-wrap">
+      <img class="product-image" id="mainImage" src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1000&q=85" alt="Elegant floral midi dress">
+    </div>
+    <div class="product-thumbnails">
+      <button class="thumbnail active"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=200&q=85" alt="Front view"></button>
+      <button class="thumbnail"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=200&q=85&crop=focalpoint&fp-y=0.3&fp-z=1.5" alt="Neckline detail"></button>
+      <button class="thumbnail"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=200&q=85&crop=focalpoint&fp-y=0.8&fp-z=1.5" alt="Skirt detail"></button>
+      <button class="thumbnail"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=200&q=85&crop=focalpoint&fp-x=0.2&fp-y=0.5&fp-z=2" alt="Fabric detail"></button>
+    </div>
+
+    <div class="product-accordion">
+      <details class="accordion-item" open>
+        <summary>Product Description <span class="icon">+</span></summary>
+        <div class="accordion-content">
+          <p>This elegant midi dress is crafted from a luxurious, lightweight fabric that drapes beautifully. It features a fitted bodice, a flowing A-line skirt, and a delicate floral pattern. Designed for versatility, it seamlessly transitions from daytime events to evening gatherings.</p>
+          <ul>
+            <li>Hidden back zipper closure</li>
+            <li>Fully lined bodice</li>
+            <li>Soft, breathable material</li>
+          </ul>
+        </div>
+      </details>
+      <details class="accordion-item">
+        <summary>Fit & Care <span class="icon">+</span></summary>
+        <div class="accordion-content">
+          <p>True to size. Model is 5'9" and wearing size S.</p>
+          <ul>
+            <li>Machine wash cold on gentle cycle</li>
+            <li>Do not bleach</li>
+            <li>Line dry in shade</li>
+            <li>Cool iron if needed</li>
+          </ul>
+        </div>
+      </details>
+      <details class="accordion-item">
+        <summary>Shipping & Returns <span class="icon">+</span></summary>
+        <div class="accordion-content">
+          <p>Free standard shipping on all USA orders over $50.</p>
+          <p>Eligible for return or exchange within 30 days of delivery. <a href="returns.html" style="text-decoration:underline;color:#a46d79;">Read our full return policy.</a></p>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <div class="eyebrow">Women's Collection • Made in USA</div>
+    <h1>Elegant Floral Midi Dress</h1>
+    <div class="rating"><span>★★★★★</span> <small>4.8 · 126 reviews</small></div>
+    <div class="price">$79.00 <del>$109.00</del></div>
+    <p class="description">A graceful midi dress designed with a flattering silhouette, soft fabric and delicate floral detailing. Proudly crafted in the USA, it's an effortless choice for brunches, evening gatherings and special occasions.</p>
+
+    <div class="option">
+      <strong>Color: <span id="selectedColor">Rose</span></strong>
+      <div class="colors">
+        <button class="color rose active" data-color="Rose" aria-label="Rose"></button>
+        <button class="color black" data-color="Black" aria-label="Black"></button>
+        <button class="color ivory" data-color="Ivory" aria-label="Ivory"></button>
+        <button class="color sage" data-color="Sage" aria-label="Sage"></button>
+      </div>
+    </div>
+
+    <div class="option">
+      <strong>Size: <span id="selectedSize">M</span></strong>
+      <div class="sizes">
+        <button class="size">XS</button><button class="size">S</button>
+        <button class="size active">M</button><button class="size">L</button><button class="size">XL</button>
+      </div>
+    </div>
+
+    <div class="option">
+      <strong>Quantity <span style="color:#2e8b57; font-weight:600; font-size:13px; margin-left:6px;">(In Stock)</span></strong>
+      <div class="quantity"><button id="minus">−</button><span id="qty">1</span><button id="plus">+</button></div>
+    </div>
+
+    <button class="checkout" id="checkout">Proceed to Checkout</button>
+  </div>
+</section>
+
+
+<section class="reviews-section" id="reviews">
+  <div class="section-heading">
+    <span>Customer Stories</span>
+    <h2>What Our Customers Say</h2>
+  </div>
+
+  <div class="reviews-summary">
+    <div class="rating-score">
+      <strong>4.8</strong>
+      <div class="large-stars">★★★★★</div>
+      <p>Based on 126 verified reviews</p>
+    </div>
+
+    <div class="rating-bars">
+      <div class="rating-row"><span>5</span><div><i style="width:88%"></i></div><small>111</small></div>
+      <div class="rating-row"><span>4</span><div><i style="width:10%"></i></div><small>12</small></div>
+      <div class="rating-row"><span>3</span><div><i style="width:2%"></i></div><small>3</small></div>
+      <div class="rating-row"><span>2</span><div><i style="width:0%"></i></div><small>0</small></div>
+      <div class="rating-row"><span>1</span><div><i style="width:0%"></i></div><small>0</small></div>
+    </div>
+  </div>
+
+  <div class="review-grid">
+    <article class="review-card">
+      <div class="review-top"><div class="review-stars">★★★★★</div><span>Verified Purchase</span></div>
+      <p class="review-text">“The dress is beautifully made and the silhouette is even more flattering than I expected. The fabric feels soft and comfortable, and the floral print is subtle enough to dress up or down.”</p>
+      <div class="review-author"><strong>Amelia R.</strong><small>New York, USA</small></div>
+    </article>
+
+    <article class="review-card">
+      <div class="review-top"><div class="review-stars">★★★★★</div><span>Verified Purchase</span></div>
+      <p class="review-text">“I wore this for a weekend dinner and received so many compliments. The fit was true to size and the length was perfect with my favorite heels.”</p>
+      <div class="review-author"><strong>Charlotte M.</strong><small>London, UK</small></div>
+    </article>
+
+    <article class="review-card">
+      <div class="review-top"><div class="review-stars">★★★★☆</div><span>Verified Purchase</span></div>
+      <p class="review-text">“Elegant without feeling overly formal. I especially like the rose color and the way the dress moves. It has quickly become one of my favorite pieces.”</p>
+      <div class="review-author"><strong>Sophie L.</strong><small>Paris, France</small></div>
+    </article>
+  </div>
+</section>
+
+<section class="suggested" id="suggested">
+  <div class="section-heading"><span>Complete Your Look</span><h2>You May Also Like</h2></div>
+  <div class="slider-wrap">
+    <button class="slider-btn prev" id="prev">‹</button>
+    <div class="slider" id="slider">
+      <article class="slide"><img src="assets/classic_wrap_dress.png" alt="Classic wrap dress"><div><h3>Classic Wrap Dress</h3><p>Elegant everyday style</p><b>$69.00</b></div></article>
+      <article class="slide"><img src="assets/silk_blouse.png" alt="Silk touch blouse"><div><h3>Silk Touch Blouse</h3><p>Soft and sophisticated</p><b>$54.00</b></div></article>
+      <article class="slide"><img src="assets/linen_dress.png" alt="Relaxed linen dress"><div><h3>Relaxed Linen Dress</h3><p>Lightweight seasonal essential</p><b>$78.00</b></div></article>
+      <article class="slide"><img src="assets/black_suit.png" alt="Modern black suit"><div><h3>Modern Black Suit</h3><p>Timeless contemporary style</p><b>$112.00</b></div></article>
+      <article class="slide"><img src="assets/satin_dress.png" alt="Evening satin dress"><div><h3>Evening Satin Dress</h3><p>Made for special moments</p><b>$89.00</b></div></article>
+    </div>
+    <button class="slider-btn next" id="next">›</button>
+  </div>
+</section>
+</main>
+
+<footer id="footer">
+  <div class="footer-grid">
+    <div><div class="footer-logo">OOQONQ Store</div><p>Thoughtfully designed women's fashion for effortless, confident and timeless style.</p></div>
+    <div><h4>Information</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms & Conditions</a><a href="returns.html">Return & Refund Policy</a></div>
+    <div><h4>Customer Care</h4><a href="#product">Product Details</a><a href="#suggested">Related Styles</a><button class="footer-contact" id="contactOpen">Contact Us</button></div>
+  </div>
+  <div class="copyright">© 2026 OOQONQ Store. All rights reserved.</div>
+</footer>
+
+
+<div class="modal" id="contactModal">
+  <div class="modal-card contact-card">
+    <button class="modal-x" id="contactClose" aria-label="Close">×</button>
+    <div id="contactFormView">
+      <div class="modal-icon">✉</div>
+      <h2>Get in Touch</h2>
+      <p>Have a question? Send us a message and our team will be happy to help.</p>
+      <form id="contactForm" novalidate>
+        <label>Full Name <span>*</span></label>
+        <input type="text" id="contactName" placeholder="Your full name" required>
+        <div class="field-error" id="nameError"></div>
+
+        <label>Email Address <span>*</span></label>
+        <input type="email" id="contactEmail" placeholder="you@ooqonq.com" required>
+        <div class="field-error" id="emailError"></div>
+
+        <label>Subject <span>*</span></label>
+        <input type="text" id="contactSubject" placeholder="How can we help?" required>
+        <div class="field-error" id="subjectError"></div>
+
+        <label>Message <span>*</span></label>
+        <textarea id="contactMessage" rows="4" placeholder="Write your message..." required></textarea>
+        <div class="field-error" id="messageError"></div>
+
+        <button type="submit" class="contact-submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="contact-success" id="contactSuccess">
+      <div class="success-icon">✓</div>
+      <h2>Message Sent Successfully!</h2>
+      <p>Thank you for contacting OOQONQ Store. Your message has been received.</p>
+      <button class="modal-action" id="successClose">Close</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <div class="modal-icon">✓</div>
+    <h2>Checkout Currently Unavailable</h2>
+    <p>Our checkout service is temporarily unavailable. No order or payment has been submitted. Please try again later.</p>
+    <button id="closeModal">Close</button>
+  </div>
+</div>
+<script src="assets/script.js"></script>
+</body>
+</html>
